@@ -1,0 +1,16 @@
+{
+  "name": "@instago/redact",
+  "version": "1.0.1",
+  "description": "Module redact",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "redact"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}
